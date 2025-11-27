@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Pedro Rian</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/ICON.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <p class="logo">Portfólio - Pedro Rian</p>
+    <nav class="nav">
+        <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#ebook">E-book</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <h1 class="titulo">Pedro Rian</h1>
+    <p class="subtitulo">Estudante de ADS • 1° Semestre</p>
+    <a href="#sobre" class="btn">Explorar</a>
+</section>
+
+<section id="sobre" class="sobre conteiner">
+    <h2>Sobre Mim</h2>
+    <div class="sobre-flex">
+        <img src="img/20251126_162834.jpg" class="sobre-img" alt="Foto Minha">
+        <p>Me chamo Pedro, tenho 18 anos e comecei na área da tecnologia em 2024 no SENAI. Atualmente estou finalizando o 1º semestre de ADS na UCB e desenvolvendo meus primeiros projetos.</p>
+    </div>
+</section>
+
+<section id="ebook" class="ebook conteiner">
+    <h2>E-book Multimídia</h2>
+    <p class="ebook-texto">A história por trás do meu primeiro projeto: o site “Harry Potter Lores”. Abaixo incluí texto, imagens e um vídeo demonstrativo.</p>
+    <div class="ebook-grid">
+        <article class="capitulo">
+            <h3>Como o projeto nasceu</h3>
+            <p>Meu interesse por desenvolvimento web começou no curso de Programação do SENAI, embora não tenha finalizado, aprendi muita coisa lá,
+                 mas meu primeiro desafio real foi construir um site completo sobre o universo de Harry Potter. Ele foi meu maior aprendizado em HTML e CSS.</p>
+            <h4>Vídeo Do Site</h4>
+            <video src="img/Gravação de Tela 2025-11-26 201609.mp4" controls></video>
+        </article>
+        <img src="img/cód hp.png" alt="Html site Harry Potter." class="ebook-img" title="Parte do HTMl do Site">
+    </div>
+</section>
+
+<section id="galeria" class="galeria conteiner">
+    <h2>Galeria</h2>
+    <input type="text" id="search" placeholder="Buscar" class="search">
+    <div class="galeria-grid">
+        <img src="img/Captura de tela 2025-11-26 170909.png" alt="Código SQL" title="Código SQL">
+        <img src="img/AF.png" alt="Site de Animais Fantásticos" title="Site Animais Fantásticos">
+        <img src="img/db.json.png" alt="Código API db.json" title="Código API">
+        <img src="img/HP Lores.png" alt="Página Harry Potter Lores" title="Site Harry Potter">
+    </div>
+</section>
+
+<section id="contato" class="contato conteiner">
+    <h2>Contato</h2>
+    <form id="form" class="form">
+        <label for="nome">Nome</label>
+        <input id="nome" type="text" placeholder="Digite seu nome" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Digite seu email" required>
+        <label for="msg">Mensagem</label>
+        <textarea id="msg" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+        <p id="form-erro" class="erro"></p>
+    </form>
+</section>
+
+<footer class="footer">
+    <p>© 2025 • Portfólio de Pedro Rian</p>
+    <a href="https://instagram.com/fwlessrian" target="_blank"><i class="fab fa-instagram"></i> Fwlessrian</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
